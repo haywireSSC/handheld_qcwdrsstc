@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP LMG1205YFXR
+D 100-V, 1.2-A, 5-A, Half-Bridge Gate Driver for Enhancement Mode GaN FETs
+K
+F http://www.ti.com/lit/gpn/lmg1205
+$ENDCMP
+#
+#End Doc Library

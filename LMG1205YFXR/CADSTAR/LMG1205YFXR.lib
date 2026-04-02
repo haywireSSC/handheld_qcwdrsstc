@@ -1,0 +1,17 @@
+.LMG1205YFXR :1 ;100-V, 1.2-A, 5-A, Half-Bridge Gate Driver for Enhancement Mode GaN FETs
+BGA12C40P4X4_173X188X68
+*STM IC
+*NGS
+*PNM 1=A1 2=A2 3=A3 4=A4 5=B1 6=B4 7=C1 8=C4 9=D1 10=D2 11=D3 12=D4
+*PLB 1="LOL" 2="VSS" 3="VDD_1" 4="LI" 5="LOH" 6="HI" 7="HS_1" 8="VDD_2" 9="HOL" 10="HOH" 11="HB" 12="HS_2"
+*MXP 12
+*DFN LMG1205YFXR
+~!Mouser Part Number (595-LMG1205YFXR)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Texas-Instruments/LMG1205YFXR?qs=u4fy%2FsgLU9NPoVE%252Ba8gN4Q%3D%3D)
+~!Manufacturer_Name (Texas Instruments)
+~!Manufacturer_Part_Number (LMG1205YFXR)
+~!Link Datasheet (http://www.ti.com/lit/gpn/lmg1205)
+~!Height (0.675mm)
+~!3D_Model (LMG1205YFXR)
+LMG1205YFXR
+1.1!U 2.1!U 3.1!U 4.1!U 5.1!U 6.1!U 7.1!U 8.1!U 9.1!U 10.1!U 11.1!U 12.1!U 

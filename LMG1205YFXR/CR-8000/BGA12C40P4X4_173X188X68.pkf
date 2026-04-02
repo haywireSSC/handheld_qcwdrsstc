@@ -1,0 +1,10 @@
+(unit MM)
+
+(package "BGA12C40P4X4_173X188X68"
+    (type UNDEF)
+    (uver 2)
+    (mountForm default
+        (footprintRef "BGA12C40P4X4_173X188X68")
+        (spec "default")
+    )
+)

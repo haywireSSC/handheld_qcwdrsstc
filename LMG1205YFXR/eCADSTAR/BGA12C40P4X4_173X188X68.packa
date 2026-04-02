@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "LMG1205YFXR"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2020-07-04-12:05:41)
+    (mountForm default
+        (footprintRef "BGA12C40P4X4_173X188X68")
+        (spec "System")
+    )
+)

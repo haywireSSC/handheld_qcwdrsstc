@@ -1,0 +1,170 @@
+;Proteus Design Interchange Format
+(PDIF
+ (vendor "SamacSys Limited")
+ (version 1 0)
+ (library
+  (part "LMG1205YFXR"
+   (description "100-V, 1.2-A, 5-A, Half-Bridge Gate Driver for Enhancement Mode GaN FETs")
+   (family "ANA")
+   (package "BGA12C40P4X4_173X188X68")
+   (attribute "Datasheet Link" "http://www.ti.com/lit/gpn/lmg1205")
+   (attribute "Geometry.Height" "0.675mm")
+   (attribute "Mouser Part Number" "595-LMG1205YFXR")
+   (attribute "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/LMG1205YFXR?qs=u4fy%2FsgLU9NPoVE%252Ba8gN4Q%3D%3D")
+   (attribute "Manufacturer_Name" "Texas Instruments")
+   (attribute "Manufacturer_Part_Number" "LMG1205YFXR")
+   (gate
+    (symbol "LMG1205YFXR")
+    (pin "LOL" A1 PS)
+    (pin "VSS" A2 PS)
+    (pin "VDD_1" A3 PS)
+    (pin "LI" A4 PS)
+    (pin "LOH" B1 PS)
+    (pin "HI" B4 PS)
+    (pin "HS_1" C1 PS)
+    (pin "VDD_2" C4 PS)
+    (pin "HOL" D1 PS)
+    (pin "HOH" D2 PS)
+    (pin "HB" D3 PS)
+    (pin "HS_2" D4 PS)
+   )
+  )
+  (symbol "LMG1205YFXR"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 200 100) (pt 1000 100) (pt 1000 -600) (pt 200 -600) (pt 200 100) (closed))
+   )
+   (terminal
+    (body (symbol "PIN") (pt 0 0) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -100) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -200) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -300) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -400) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -500) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1200 0) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1200 -100) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1200 -200) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1200 -300) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1200 -400) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1200 -500) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+  )
+  (symbol "PIN"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 200 0))))
+  (symbol "PINSHORT"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 100 0))))
+  (package "BGA12C40P4X4_173X188X68"
+   (units MM)
+   (layer OCCA
+    (graphic
+     (stroke 0.05)
+     (path
+      (closed true)
+      (pt -1.878 1.952)
+      (pt 1.878 1.952)
+      (pt 1.878 -1.953)
+      (pt -1.878 -1.953)
+      (pt -1.878 1.952))))
+   (layer TASM
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -0.863 0.938)
+      (pt 0.863 0.938)
+      (pt 0.863 -0.937)
+      (pt -0.863 -0.937)
+      (pt -0.863 0.938))))
+   (layer TASM
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed false)
+      (pt -0.863 0.461)
+      (pt -0.387 0.937))))
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed false)
+      (pt -0.6 1.056)
+      (pt 1.056 1.056)
+      (pt 1.056 -1.056)
+      (pt -1.056 -1.056)
+      (pt -1.056 0.6)
+      (pt -0.6 1.056))))
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (circle
+      (pt -0.956 1.056) (pt -1.156 1.056)
+     )
+    )
+   )
+   (leg A1 (pt -0.6 0.6) (padstack 0))
+   (leg A2 (pt -0.2 0.6) (padstack 0))
+   (leg A3 (pt 0.2 0.6) (padstack 0))
+   (leg A4 (pt 0.6 0.6) (padstack 0))
+   (leg B1 (pt -0.6 0.2) (padstack 0))
+   (leg B4 (pt 0.6 0.2) (padstack 0))
+   (leg C1 (pt -0.6 -0.2) (padstack 0))
+   (leg C4 (pt 0.6 -0.2) (padstack 0))
+   (leg D1 (pt -0.6 -0.6) (padstack 0))
+   (leg D2 (pt -0.2 -0.6) (padstack 0))
+   (leg D3 (pt 0.2 -0.6) (padstack 0))
+   (leg D4 (pt 0.6 -0.6) (padstack 0))
+   (padstack 0
+    (plated false)
+    (pad (layer TCOP) (round 0.212))
+   )
+   (model "LMG1205YFXR.stp"
+    (euler 0 0 0)
+    (offset 0 0 0)
+   )
+  )
+ )
+)

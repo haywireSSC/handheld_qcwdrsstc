@@ -1,0 +1,16 @@
+.UCC14140QDWNRQ1 :1 ;Isolated DC/DC Converters - SMD Automotive, 1.5-W, 12-V VIN, 25-V VOUT high-density &gt;3-kVRMS isolated DC/DC module 36-SO-MOD -40 to 125
+SOP65P1030X355-36N
+*STM IC
+*NGS
+*PLB 1="GNDP_1" 2="GNDP_2" 3="'PG'" 4="ENA" 5="GNDP_3" 6="VIN_1" 7="VIN_2" 8="GNDP_4" 9="GNDP_5" 10="GNDP_6" 11="GNDP_7" 12="GNDP_8" 13="GNDP_9" 14="GNDP_10" 15="GNDP_11" 16="GNDP_12" 17="GNDP_13" 18="GNDP_14" 19="VEE_1" 20="VEE_2" 21="VEE_3" 22="VEE_4" 23="VEE_5" 24="VEE_6" 25="VEE_7" 26="VEE_8" 27="VEE_9" 28="VDD_1" 29="VDD_2" 30="VEE_10" 31="VEE_11" 32="RLIM" 33="FBVEE" 34="FBVDD" 35="VEEA" 36="VEE_12"
+*MXP 36
+*DFN UCC14140QDWNRQ1
+~!Mouser Part Number (595-UCC14140QDWNRQ1)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Texas-Instruments/UCC14140QDWNRQ1?qs=1Kr7Jg1SGW9czlb4oovt2w%3D%3D)
+~!Manufacturer_Name (Texas Instruments)
+~!Manufacturer_Part_Number (UCC14140QDWNRQ1)
+~!Link Datasheet (https://www.ti.com/lit/gpn/ucc14140-q1)
+~!Height (3.55mm)
+~!3D_Model (UCC14140QDWNRQ1)
+UCC14140QDWNRQ1
+1.1!U 2.1!U 3.1!U 4.1!U 5.1!U 6.1!U 7.1!U 8.1!U 9.1!U 10.1!U 11.1!U 12.1!U 13.1!U 14.1!U 15.1!U 16.1!U 17.1!U 18.1!U 36.1!U 35.1!U 34.1!U 33.1!U 32.1!U 31.1!U 30.1!U 29.1!U 28.1!U 27.1!U 26.1!U 25.1!U 24.1!U 23.1!U 22.1!U 21.1!U 20.1!U 19.1!U 

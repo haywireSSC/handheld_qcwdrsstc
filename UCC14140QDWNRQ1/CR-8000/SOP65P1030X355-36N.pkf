@@ -1,0 +1,10 @@
+(unit MM)
+
+(package "SOP65P1030X355-36N"
+    (type UNDEF)
+    (uver 2)
+    (mountForm default
+        (footprintRef "SOP65P1030X355-36N")
+        (spec "default")
+    )
+)

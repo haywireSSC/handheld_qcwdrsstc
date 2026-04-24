@@ -1,0 +1,312 @@
+;Proteus Design Interchange Format
+(PDIF
+ (vendor "SamacSys Limited")
+ (version 1 0)
+ (library
+  (part "UCC14140QDWNRQ1"
+   (description "Isolated DC/DC Converters - SMD Automotive, 1.5-W, 12-V VIN, 25-V VOUT high-density &gt;3-kVRMS isolated DC/DC module 36-SO-MOD -40 to 125")
+   (family "ANA")
+   (package "SOP65P1030X355-36N")
+   (attribute "Datasheet Link" "https://www.ti.com/lit/gpn/ucc14140-q1")
+   (attribute "Geometry.Height" "3.55mm")
+   (attribute "Mouser Part Number" "595-UCC14140QDWNRQ1")
+   (attribute "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/UCC14140QDWNRQ1?qs=1Kr7Jg1SGW9czlb4oovt2w%3D%3D")
+   (attribute "Manufacturer_Name" "Texas Instruments")
+   (attribute "Manufacturer_Part_Number" "UCC14140QDWNRQ1")
+   (gate
+    (symbol "UCC14140QDWNRQ1")
+    (pin "GNDP_1" 1 PS)
+    (pin "GNDP_2" 2 PS)
+    (pin "$PG$" 3 PS)
+    (pin "ENA" 4 PS)
+    (pin "GNDP_3" 5 PS)
+    (pin "VIN_1" 6 PS)
+    (pin "VIN_2" 7 PS)
+    (pin "GNDP_4" 8 PS)
+    (pin "GNDP_5" 9 PS)
+    (pin "GNDP_6" 10 PS)
+    (pin "GNDP_7" 11 PS)
+    (pin "GNDP_8" 12 PS)
+    (pin "GNDP_9" 13 PS)
+    (pin "GNDP_10" 14 PS)
+    (pin "GNDP_11" 15 PS)
+    (pin "GNDP_12" 16 PS)
+    (pin "GNDP_13" 17 PS)
+    (pin "GNDP_14" 18 PS)
+    (pin "VEE_12" 36 PS)
+    (pin "VEEA" 35 PS)
+    (pin "FBVDD" 34 PS)
+    (pin "FBVEE" 33 PS)
+    (pin "RLIM" 32 PS)
+    (pin "VEE_11" 31 PS)
+    (pin "VEE_10" 30 PS)
+    (pin "VDD_2" 29 PS)
+    (pin "VDD_1" 28 PS)
+    (pin "VEE_9" 27 PS)
+    (pin "VEE_8" 26 PS)
+    (pin "VEE_7" 25 PS)
+    (pin "VEE_6" 24 PS)
+    (pin "VEE_5" 23 PS)
+    (pin "VEE_4" 22 PS)
+    (pin "VEE_3" 21 PS)
+    (pin "VEE_2" 20 PS)
+    (pin "VEE_1" 19 PS)
+   )
+  )
+  (symbol "UCC14140QDWNRQ1"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 200 100) (pt 1200 100) (pt 1200 -1800) (pt 200 -1800) (pt 200 100) (closed))
+   )
+   (terminal
+    (body (symbol "PIN") (pt 0 0) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -100) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -200) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -300) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -400) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -500) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -600) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -700) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -800) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -900) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -1000) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -1100) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -1200) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -1300) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -1400) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -1500) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -1600) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -1700) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1400 0) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1400 -100) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1400 -200) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1400 -300) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1400 -400) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1400 -500) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1400 -600) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1400 -700) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1400 -800) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1400 -900) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1400 -1000) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1400 -1100) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1400 -1200) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1400 -1300) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1400 -1400) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1400 -1500) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1400 -1600) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1400 -1700) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+  )
+  (symbol "PIN"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 200 0))))
+  (symbol "PINSHORT"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 100 0))))
+  (package "SOP65P1030X355-36N"
+   (units MM)
+   (layer OCCA
+    (graphic
+     (stroke 0.05)
+     (path
+      (closed true)
+      (pt -5.925 6.715)
+      (pt 5.925 6.715)
+      (pt 5.925 -6.715)
+      (pt -5.925 -6.715)
+      (pt -5.925 6.715))))
+   (layer TASM
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -3.75 6.415)
+      (pt 3.75 6.415)
+      (pt 3.75 -6.415)
+      (pt -3.75 -6.415)
+      (pt -3.75 6.415))))
+   (layer TASM
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed false)
+      (pt -3.75 5.765)
+      (pt -3.1 6.415))))
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed true)
+      (pt -3.425 6.415)
+      (pt 3.425 6.415)
+      (pt 3.425 -6.415)
+      (pt -3.425 -6.415)
+      (pt -3.425 6.415))))
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed false)
+      (pt -5.675 6.1)
+      (pt -3.775 6.1))))
+   (leg 1 (pt -4.725 5.525) (padstack 0))
+   (leg 2 (pt -4.725 4.875) (padstack 0))
+   (leg 3 (pt -4.725 4.225) (padstack 0))
+   (leg 4 (pt -4.725 3.575) (padstack 0))
+   (leg 5 (pt -4.725 2.925) (padstack 0))
+   (leg 6 (pt -4.725 2.275) (padstack 0))
+   (leg 7 (pt -4.725 1.625) (padstack 0))
+   (leg 8 (pt -4.725 0.975) (padstack 0))
+   (leg 9 (pt -4.725 0.325) (padstack 0))
+   (leg 10 (pt -4.725 -0.325) (padstack 0))
+   (leg 11 (pt -4.725 -0.975) (padstack 0))
+   (leg 12 (pt -4.725 -1.625) (padstack 0))
+   (leg 13 (pt -4.725 -2.275) (padstack 0))
+   (leg 14 (pt -4.725 -2.925) (padstack 0))
+   (leg 15 (pt -4.725 -3.575) (padstack 0))
+   (leg 16 (pt -4.725 -4.225) (padstack 0))
+   (leg 17 (pt -4.725 -4.875) (padstack 0))
+   (leg 18 (pt -4.725 -5.525) (padstack 0))
+   (leg 19 (pt 4.725 -5.525) (padstack 0))
+   (leg 20 (pt 4.725 -4.875) (padstack 0))
+   (leg 21 (pt 4.725 -4.225) (padstack 0))
+   (leg 22 (pt 4.725 -3.575) (padstack 0))
+   (leg 23 (pt 4.725 -2.925) (padstack 0))
+   (leg 24 (pt 4.725 -2.275) (padstack 0))
+   (leg 25 (pt 4.725 -1.625) (padstack 0))
+   (leg 26 (pt 4.725 -0.975) (padstack 0))
+   (leg 27 (pt 4.725 -0.325) (padstack 0))
+   (leg 28 (pt 4.725 0.325) (padstack 0))
+   (leg 29 (pt 4.725 0.975) (padstack 0))
+   (leg 30 (pt 4.725 1.625) (padstack 0))
+   (leg 31 (pt 4.725 2.275) (padstack 0))
+   (leg 32 (pt 4.725 2.925) (padstack 0))
+   (leg 33 (pt 4.725 3.575) (padstack 0))
+   (leg 34 (pt 4.725 4.225) (padstack 0))
+   (leg 35 (pt 4.725 4.875) (padstack 0))
+   (leg 36 (pt 4.725 5.525) (padstack 0))
+   (padstack 0
+    (plated false)
+    (pad (layer TCOP) (rectf 0.45 1.9 0 0 0))
+   )
+   (model "UCC14140QDWNRQ1.stp"
+    (euler 0 0 0)
+    (offset 0 0 0)
+   )
+  )
+ )
+)

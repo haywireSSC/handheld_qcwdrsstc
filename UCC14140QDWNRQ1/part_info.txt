@@ -1,0 +1,9 @@
+Manufacturer=Texas Instruments
+PartNumber=UCC14140QDWNRQ1
+PartCategory=Integrated Circuit
+PackageCategory=Small Outline Packages
+PinCount=36
+Version=1.1
+Released=2024-03-23 04:09:05
+Downloaded=2026-04-09 15:31:41
+3D=Y

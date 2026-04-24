@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "UCC14140QDWNRQ1"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2024-03-23-04:09:05)
+    (mountForm default
+        (footprintRef "SOP65P1030X355-36N")
+        (spec "System")
+    )
+)

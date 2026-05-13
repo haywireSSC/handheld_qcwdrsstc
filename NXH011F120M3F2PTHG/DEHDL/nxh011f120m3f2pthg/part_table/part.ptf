@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'NXH011F120M3F2PTHG'
+CLASS = IC
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET";
+{========================================================================================}
+ "onsemi", "NXH011F120M3F2PTHG" (!) = "", "NXH011F120M3F2PTHG", "Other", "", "", "NXH011F120M3F2PTHG", "https://www.arrow.com/en/products/nxh011f120m3f2pthg/on-semiconductor?utm_currency=USD&region=nac", "Silicon Carbide (SiC) Module  EliteSiC, 11 mohm, 1200 V, SiC M3S MOSFET, Full Bridge, F2 Package", "https://www.onsemi.com/pub/Collateral/NXH011F120M3F2PT-D.PDF"
+END_PART
+
+END.

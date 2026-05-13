@@ -1,0 +1,131 @@
+(footprint "MSD1038V-104MEC"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "b7e59058-33d6-40fb-aa8e-8d754053ff80")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "MSD1038V-104MEC"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "3ddf1191-675b-4df5-8594-440e10036316")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5b5a3a72-65ee-4ec2-8d65-0621846942e9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "96f75d0a-ace5-412e-81e5-49c616acc3e8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -5 -5)
+		(end 5 5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "aaf7e47d-d971-4ee5-866f-af629d802bff")
+	)
+	(fp_rect
+		(start -5.25 -5.35)
+		(end 5.25 5.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "eae7bfcc-d026-4b3c-bcf3-63d36bc84c80")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "1a8daf2d-e987-4c77-a12c-1a280c71c062")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at 1.025 -3.9)
+		(size 1.25 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "16aa5237-f4fb-4528-904e-749349fba7d9")
+	)
+	(pad "2" smd roundrect
+		(at -1.025 -3.9)
+		(size 1.25 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "1abb68ca-c42a-478a-b66c-e21e1aac373b")
+	)
+	(pad "3" smd roundrect
+		(at -1.025 3.9)
+		(size 1.25 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "0d82ba46-ea6c-44b8-9b92-1527a1d8c119")
+	)
+	(pad "4" smd roundrect
+		(at 1.025 3.9)
+		(size 1.25 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "b927035f-636f-445e-8bd4-7204d04e269f")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/MSD1038V.STEP"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)

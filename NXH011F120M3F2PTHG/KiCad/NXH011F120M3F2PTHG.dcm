@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP NXH011F120M3F2PTHG
+D Silicon Carbide (SiC) Module  EliteSiC, 11 mohm, 1200 V, SiC M3S MOSFET, Full Bridge, F2 Package
+K
+F https://www.onsemi.com/pub/Collateral/NXH011F120M3F2PT-D.PDF
+$ENDCMP
+#
+#End Doc Library

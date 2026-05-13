@@ -1,0 +1,18 @@
+.NXH011F120M3F2PTHG :1 ;Silicon Carbide (SiC) Module  EliteSiC, 11 mohm, 1200 V, SiC M3S MOSFET, Full Bridge, F2 Package
+NXH011F120M3F2PTHG
+*STM IC
+*NGS
+*PLB 1="TH1" 2="TH2" 3="AC1_1" 4="AC1_2" 5="AC1_3" 6="AC1_4" 7="G1" 8="S1" 9="G3" 10="S3" 11="AC2_1" 12="AC2_2" 13="AC2_3" 14="AC2_4" 15="G4" 16="S4" 17="DC-2_1" 18="DC-2_2" 19="DC-2_3" 20="DC-2_4" 21="DC+_1" 22="DC+_2" 23="DC+_3" 24="DC+_4" 25="DC+_5" 26="DC+_6" 27="DC+_7" 28="DC+_8" 29="DC-1_1" 30="DC-1_2" 31="DC-1_3" 32="DC-1_4" 33="S2" 34="G2"
+*MXP 40
+*DFN NXH011F120M3F2PTHG
+~!Manufacturer_Name (onsemi)
+~!Manufacturer_Part_Number (NXH011F120M3F2PTHG)
+~!Mouser Part Number (-)
+~!Mouser Price/Stock (-)
+~!Arrow Part Number (NXH011F120M3F2PTHG)
+~!Link Arrow Price/Stock (https://www.arrow.com/en/products/nxh011f120m3f2pthg/on-semiconductor?utm_currency=USD&region=nac)
+~!Link Datasheet (https://www.onsemi.com/pub/Collateral/NXH011F120M3F2PT-D.PDF)
+~!Height (-)
+~!3D_Model (NXH011F120M3F2PTHG)
+NXH011F120M3F2PTHG
+1.1!U 2.1!U 3.1!U 4.1!U 5.1!U 6.1!U 7.1!U 8.1!U 9.1!U 10.1!U 11.1!U 12.1!U 13.1!U 14.1!U 15.1!U 16.1!U 17.1!U 18.1!U 19.1!U 20.1!U 21.1!U 22.1!U 23.1!U 24.1!U 25.1!U 26.1!U 27.1!U 28.1!U 29.1!U 30.1!U 31.1!U 32.1!U 33.1!U 34.1!U 

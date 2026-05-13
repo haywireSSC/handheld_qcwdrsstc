@@ -91,6 +91,17 @@
 		(uuid "fc0d4cc0-2ee1-4e03-ad99-2cd02f92f9bc")
 	)
 	(fp_rect
+		(start -3.3 -2.1)
+		(end 3.3 2.1)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "5c3740de-0028-430f-865f-da7deb49f005")
+	)
+	(fp_rect
 		(start -2.25 -1.75)
 		(end 2.25 1.75)
 		(stroke

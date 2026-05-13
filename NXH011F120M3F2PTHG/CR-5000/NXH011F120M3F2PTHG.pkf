@@ -1,0 +1,10 @@
+(unit MM)
+
+(package "NXH011F120M3F2PTHG"
+    (type UNDEF)
+    (uver 2)
+    (mountForm default
+        (footprintRef "NXH011F120M3F2PTHG")
+        (spec "default")
+    )
+)

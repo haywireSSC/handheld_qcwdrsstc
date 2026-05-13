@@ -174,17 +174,6 @@
 		(layer "F.SilkS")
 		(uuid "6984cc58-cc8a-41c8-8c79-907739243a15")
 	)
-	(fp_rect
-		(start -25.5 -21.25)
-		(end 25.5 21.25)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(fill no)
-		(layer "Edge.Cuts")
-		(uuid "d9f85292-a53f-4446-9edd-6038055d2e5b")
-	)
 	(fp_circle
 		(center -25.5 -21.25)
 		(end -24.1 -21.25)
@@ -582,4 +571,15 @@
 		(uuid "6ba3d172-ef0c-40bb-9e91-ed11939256aa")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/NXH011F120M3F2PTHG/3D/NXH011F120M3F2PTHG.stp"
+		(offset
+			(xyz 0 0 -1)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 180 -0)
+		)
+	)
 )
